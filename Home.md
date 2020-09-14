@@ -4,3 +4,5 @@ This is where we will organize material for the book club; schedules, questions 
 
 Anyone can contribute to it.  We want this to be a shared resource for the club. 
 
+The [Schedule](Schedule.md) for the 2020 book club is available. 
+
