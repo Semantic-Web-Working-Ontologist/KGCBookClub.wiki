@@ -2,7 +2,7 @@
 
 There will be 15 sessions (1 logistic, and 14 content), on the following schedule:
 
-### Sep 16, 2020 Logistics and Introduction
+### Sep 16, 2020 [Logistics and Introduction](Logistics and Introduction)
 ### Sep 23, 2020 Chapters 1-3
 ### Sep 30, 2020 Chapter 4
 ### Oct 7, 2020 Chapter 6
