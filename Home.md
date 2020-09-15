@@ -2,7 +2,7 @@
 
 This club is for reading [Semantic Web for the Working Ontologist, third edition](http://www.morganclaypoolpublishers.com/catalog_Orig/product_info.php?products_id=1564).  A discount code for purchasing the book is available when you sign up for the book club. 
 
-This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, participating in discussions. 
+This is a book club, not a class; the participants are expected to, well, participate.  This can mean asking questions, proposing answers, and participating in discussions. 
 
 
 ## Code of conduct
