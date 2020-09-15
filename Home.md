@@ -40,7 +40,7 @@ We'll use the github "issues" feature to ask questions.    If you want to pose a
 1. Type your question
 1. Click "Submit"
 
-## [[Anonymous questions]Anonymous]
+## [[Anonymous questions|Anonymous]]
 
 As the saying goes, there are no stupid questions.   But maybe you are still shy about asking questions?  We have set up a method to ask anonymous questions.   This works even before you have a github login, so this will help us to bootstrap the book club. 
 
