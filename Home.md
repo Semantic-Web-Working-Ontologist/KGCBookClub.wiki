@@ -13,9 +13,26 @@ This is a professional meeting, and it is expected that all attendees will compo
 
 We will use this Wiki to manage content for the book club.  Each session has its own page, summarized in the [Schedule](Book-Club-Reading-Schedule).  This is a wiki; we'd like all participants to contribute to it, including questions, answers, discussion points, etc. We want this to be a shared resource for the club. 
 
-## Contributing to the Wiki
+### Contributing to the Wiki
 
 In order to fully contribute to the wiki, you will have to have a github account.  If you don't already have one, please sign up for github; it's free and easy to sign up for, and useful for a lot of things.   The wiki pages can be read by anyone, but in order to contribute, you need to sign in.  If you aren't registered for github, you can do so easily at the top of this page.  
+
+### Wiki pages
+
+Each session has its own page, with sections for Questions and Minutes.  We will gather questions up until the Tuesday before the meeting (probably cut off around noon eastern time), and put them into the wiki; these will guide the start of the discussion.  Of course, more questions can come up just before or even during the meeting; we'll do our best to chronicle these. 
+
+Answers will be minuted during the meeting, as best we can.  We may nominate a 'scribe' for each meeting to help record these. 
+
+## Asking questions
+
+We'll use the github "issues" feature to ask questions.    If you want to pose a question before the meeting, follow these instructions:
+
+1. Login to github
+1. Navigate to this repository, [KGC Book Club](https://github.com/Semantic-Web-Working-Ontologist/KGCBookClub).
+1. Click "Issues" under the name of the repo (there is an exclamation point (!) in a circle next to this; there's another "Issues" link at the very top of the page; don't click that one)
+1. At the right-hand side of the page, you'll see a big green button that says, "New Issue".  Click that. 
+1. Type your question
+1. Click "Submit"
 
 ## Attending the Meetings
 
