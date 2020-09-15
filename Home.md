@@ -43,10 +43,13 @@ Passcode: check calendar invite
 ## Discussing the Book During the Week:
 1. Slack signup link: https://app.slack.com/client/T010MA9PX3K/C010JHYAB9Q 
 2. Join the #bookclub channel
+
 Instructions: 
-On the left hand panel in Slack, hover your mouse near the heading “Channels”, until the three stacked dots--a link to the settings menu--appear. 
-Click these, and then select “browse channels” from the drop-down menu that appears. 
-Then scroll to “#bookclub” and press join. 
+
+1. On the left hand panel in Slack, hover your mouse near the heading “Channels”, until the three stacked dots--a link to the settings menu--appear. 
+1. Click these, and then select “browse channels” from the drop-down menu that appears. 
+1. scroll to “#bookclub” 
+1. press join. 
 
 ## Viewing recordings
 Will be posted in #bookclub Slack channel and hosted at https://conference.knowledgegraph.tech/
