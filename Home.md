@@ -44,7 +44,7 @@ Passcode: check calendar invite
 1. Slack signup link: https://app.slack.com/client/T010MA9PX3K/C010JHYAB9Q 
 2. Join the #bookclub channel
 
-### Instructions: 
+#### Instructions: 
 
 1. On the left hand panel in Slack, hover your mouse near the heading “Channels”, until the three stacked dots--a link to the settings menu--appear. 
 1. Click these, and then select “browse channels” from the drop-down menu that appears. 
