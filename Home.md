@@ -7,7 +7,7 @@ This is a book club, not a class; the participants are expected to, well, partic
 
 ## Code of conduct
 
-This is a professional meeting, and it is expected that all attendees will comport themselves in a professional manner, and are expected to observe the [Code of Conduct](https://www.knowledgegraph.tech/the-knowledge-graph-conference-kgc/code-of-conduct/) of the Knowledge Graph conference. 
+This is a professional meeting, and it is expected that all attendees will comport themselves in a professional manner, and are expected to observe the [Code of Conduct](https://www.knowledgegraph.tech/the-knowledge-graph-conference-kgc/code-of-conduct/) of the Knowledge Graph Conference and Community. 
 
 ## The Club Wiki
 
