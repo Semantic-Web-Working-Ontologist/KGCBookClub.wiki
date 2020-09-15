@@ -17,14 +17,7 @@
 
 
 
-Handout:
-* Zoom meeting link and passcode
-* Slack signup link
-* Github link
 
-
-
-[a]I am sure you have thoughts on this, @dallemang@acm.org
 
 ## Questions
 
