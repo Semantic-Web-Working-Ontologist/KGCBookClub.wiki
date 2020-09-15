@@ -34,9 +34,7 @@ We'll use the github "issues" feature to ask questions.    If you want to pose a
 #### Instructions:
 
 1. Login to github
-1. Navigate to this repository, [KGC Book Club](https://github.com/Semantic-Web-Working-Ontologist/KGCBookClub).
-1. Click "Issues" under the name of the repo (there is an exclamation point (!) in a circle next to this; there's another "Issues" link at the very top of the page; don't click that one)
-1. At the right-hand side of the page, you'll see a big green button that says, "New Issue".  Click that. 
+1. Click [here](https://github.com/Semantic-Web-Working-Ontologist/KGCBookClub/issues/new/choose) to start the question submission process. 
 1. Type your question
 1. Click "Submit"
 
@@ -55,8 +53,10 @@ Keep in mind that the [Code of Conduct](https://www.knowledgegraph.tech/the-know
 
 ## Attending the Meetings
 
-Wednesdays at 11 am EST
-Zoom meeting link: https://us02web.zoom.us/j/82841683444?pwd=OVUzUENJT2JFNjQ4U013SlJiNDE3Zz09
+Meetings take place every Wednesday at 11 am EST, starting Sept 16, 2020 going until Dec 23, 2020. 
+
+Zoom meeting link: <https://us02web.zoom.us/j/82841683444?pwd=OVUzUENJT2JFNjQ4U013SlJiNDE3Zz09>
+
 Passcode: check calendar invite 
 
 ## Discussing the Book During the Week:
