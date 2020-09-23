@@ -41,7 +41,7 @@
 
 ## Meeting Minutes
 
-* Report errors by creating a new issue on the GitHub site.
+* Report book errors by creating a new issue on the GitHub site.
 
 ## Zoom chat transcript
 
