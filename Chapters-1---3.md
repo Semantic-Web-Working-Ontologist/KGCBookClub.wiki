@@ -32,8 +32,8 @@
 * Proposals for extending RDF and SPARQL
 * Related to reification (annotation?)
 * DuCharme (_Learning SPARQL_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model.
-* Craig: "Is it fair to say RDF* and SPARQL* are a response to property graphs, and an attempt to align RDF with property graphs?
-   * Dean: Of course.
+* Craig: "Is it fair to say RDF* and SPARQL* are a response to property graphs, and an attempt to align RDF with property graphs?"
+   * Dean: Yes.
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
 
