@@ -5,3 +5,9 @@ At various points in the meeting, we make references to other resources.  This i
 [RDF* and SPARQL*](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)
 
 [Ontology Engineering](https://www.amazon.com/Ontology-Engineering-Synthesis-Lectures-Semantic/dp/1681733102)
+
+I had trouble finding normative information about the OMG CVL (Commonality Variability language), but here is a talk about it: 
+
+[Commonality Variability standard](http://vamos2013.isti.cnr.it/downloads/Haugen-ChaosVanityLimitations.pdf)
+
+
