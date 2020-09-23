@@ -18,7 +18,10 @@
 * Hendler - A good semantic model is modular (as opposed to monolithic). This PoV has informed the development of ontologies in that they can be specific to a domain and then be combined with each other.
 * From software engineering: tight cohesion and loose coupling
 * Assessing a semantic model via competency questions: Questions that the model should be able to answer; can also be driven by use cases--does the model cover them sufficiently?
-
+* Stephan - Recommends frugality, sparseness, and extendability. Must balance these with "future proofing."
+   * Dean - this brings to mind scoping - you can't wait to start your project until your model is "done" (it never will be). Best to iterate, starting with a bit of modeling and build on it.
+   * Dean - be careful to not carry over ERD/relational "baggage" when building a semantic model.
+ 
 ### How does RDF deal with multiple frames of data? For example, celebrity Obama and president Obama? Are they linked to one same entity?
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
