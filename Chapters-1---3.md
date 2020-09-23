@@ -24,6 +24,10 @@
  
 ### How does RDF deal with multiple frames of data? For example, celebrity Obama and president Obama? Are they linked to one same entity?
 
+* In some sense RDF is mute on this question in that there's more than one way to tackle it.
+* Similar to the "Pluto" example in the book--how does one reconcile the astronomical view with the astrological one? In the book, the two models are merged by having hem both point to the same URI
+* Can also, though, have two separate URIs, one for each PoV. In the end it comes down to what makes sense for your domain.
+
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
 
 ## Meeting Minutes
