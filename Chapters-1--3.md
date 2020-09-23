@@ -39,21 +39,22 @@
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other?
 
+* This question wasn't addressed directly, but was touched on above, in the "RDF* and SPARQL*" section.
 ## Meeting Minutes
 
 * Report book errors by creating a new issue on the GitHub site.
 
 ## Zoom chat transcript
 
-* Jim Hendler: At the risk of promoting a different book, https://www.amazon.com/Ontology-Engineering-Synthesis-Lectures-Semantic/dp/1681733102 is more focused on ontology development per se, but has a lot about developing use cases and competency questions at a level deeper than when Dean and I went into it
+* Jim Hendler: At the risk of promoting a different book, Kendall and McGuinness' _[Ontology Engineering](https://www.amazon.com/Ontology-Engineering-Synthesis-Lectures-Semantic/dp/1681733102)_ is more focused on ontology development per se, but has a lot about developing use cases and competency questions at a level deeper than when Dean and I went into it
 
 * Yutong Luo: One of the hardest issues in the modeling is the one of “how expressive” — these days a slogan “just enough ontology” is out there — bottom line is to use what you need for the case your working on - as Dean just said, iteration is a good way to do this
-RDF* and SPARQL* are discussed in https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/ for those wondering
+RDF* and SPARQL* are discussed in "[Position Statement: The RDF* and SPARQL* Approach to Annotate Statements in RDF and to Reconcile RDF and Property Graphs](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)" for those wondering
 but it’s essentially a way to standardize something that each of the stores does differently
 
 * Craig Trim: Is it fair to say rdf* and sparql* are a response to property graphs, and an attempt to align RDF with property graphs?
 
-* David Etlin: Linguists reify events to give semantics of verbs http://verbs.colorado.edu/~mpalmer/Ling7800/ParsonsMP.pdf 
+* David Etlin: Linguists reify events to give semantics of verbs (Slides: ["Terence Parsons (1990):Events in the Semantics of English, A Study in Subatomic Semantics](http://verbs.colorado.edu/~mpalmer/Ling7800/ParsonsMP.pdf)")
 
 * Dean Allemang: I'm sure folks would be interested to see the OMG standard and the blog you mentioned from Bob Duchamp blog: "Reification is irrelevant"
 
