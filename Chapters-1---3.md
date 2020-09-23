@@ -29,6 +29,12 @@
 * Can also, though, have two separate URIs, one for each PoV. In the end it comes down to what makes sense for your domain.
 * RDF+ and SKOS have much to say on this topic. Stay tuned.
 
+### RDF* and SPARQL*
+
+* Proposals for extending RDF and SPARQL
+* Related to reification (annotation?)
+* DuCharme (_Learning SPARQL_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model.
+
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
 
 ## Meeting Minutes
