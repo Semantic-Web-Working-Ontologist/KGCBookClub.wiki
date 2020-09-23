@@ -15,7 +15,9 @@
    * Come from software re-use
    * Help guide you when building a model - what do the entities/things in the UoD have in common? That's the high level. How do they differ/vary? That's the low level.
 * A good semantic model manages to cover both variability and commonality
-* Hendler - A good semantic model is modular (as opposed to monolithic). This PoV has informed the development of ontologies in that they can be specific to a domain and then be combined. 
+* Hendler - A good semantic model is modular (as opposed to monolithic). This PoV has informed the development of ontologies in that they can be specific to a domain and then be combined.
+* From software engineering: tight cohesion and loose coupling
+* 
 
 ### How does RDF deal with multiple frames of data? For example, celebrity Obama and president Obama? Are they linked to one same entity?
 
