@@ -35,7 +35,7 @@
 * Bob DuCharme (_[Learning SPARQL](http://www.learningsparql.com/)_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model. More [here](http://www.bobdc.com/blog/reification-is-a-red-herring/).
 * Craig: "Is it fair to say RDF* and SPARQL* are a response to property graphs, and an attempt to align RDF with property graphs?"
    * Dean: Yes.
-* Position Statement: The [[RDF*]] and [[SPARQL*]] Approach to Annotate Statements in [[RDF]] and to Reconcile [[RDF]] and [[Property Graph]]s | Olaf Hartig - [link](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)
+* Reference (see Yutong's note, below): "[Position Statement: The RDF* and SPARQL* Approach to Annotate Statements in RDF and to Reconcile RDF and Property Graphs](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)" by Olaf Hartig
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other?
 
