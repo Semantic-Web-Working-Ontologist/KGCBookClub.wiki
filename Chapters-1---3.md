@@ -17,7 +17,7 @@
 * A good semantic model manages to cover both variability and commonality
 * Hendler - A good semantic model is modular (as opposed to monolithic). This PoV has informed the development of ontologies in that they can be specific to a domain and then be combined with each other.
 * From software engineering: tight cohesion and loose coupling
-* Assessing a semantic model via competency questions: Questions that the model should be able to answer. 
+* Assessing a semantic model via competency questions: Questions that the model should be able to answer; can also be driven by use cases--does the model cover them sufficiently?
 
 ### How does RDF deal with multiple frames of data? For example, celebrity Obama and president Obama? Are they linked to one same entity?
 
