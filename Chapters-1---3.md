@@ -37,6 +37,7 @@
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
 
+
 ## Meeting Minutes
 
 * Report errors by creating a new issue on the GitHub site.
