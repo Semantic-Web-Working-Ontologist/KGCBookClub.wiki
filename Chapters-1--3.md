@@ -32,7 +32,7 @@
 
 * Proposals for extending RDF and SPARQL
 * Related to reification (annotation?)
-* Bob DuCharme (_Learning SPARQL_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model.
+* Bob DuCharme (_Learning SPARQL_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model. More [here](http://www.bobdc.com/blog/reification-is-a-red-herring/).
 * Craig: "Is it fair to say RDF* and SPARQL* are a response to property graphs, and an attempt to align RDF with property graphs?"
    * Dean: Yes.
 * Position Statement: The [[RDF*]] and [[SPARQL*]] Approach to Annotate Statements in [[RDF]] and to Reconcile [[RDF]] and [[Property Graph]]s | Olaf Hartig - [link](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)
