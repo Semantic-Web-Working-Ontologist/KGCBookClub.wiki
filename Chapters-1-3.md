@@ -11,4 +11,6 @@
 
 ### How does RDF deal with multiple frames of data? For example, celebrity Obama and president Obama? Are they linked to one same entity?
 
+### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other
+
 ## Meeting Minutes
