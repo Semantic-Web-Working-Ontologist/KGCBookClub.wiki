@@ -35,7 +35,7 @@
 * Bob DuCharme (_[Learning SPARQL](http://www.learningsparql.com/)_ author): Sometimes when you think you need to reify you've likely missed a concept that belongs on your model. More [here](http://www.bobdc.com/blog/reification-is-a-red-herring/).
 * Craig: "Is it fair to say RDF* and SPARQL* are a response to property graphs, and an attempt to align RDF with property graphs?"
    * Dean: Yes.
-* Reference (see Yutong's note, below): "[Position Statement: The RDF* and SPARQL* Approach to Annotate Statements in RDF and to Reconcile RDF and Property Graphs](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)" by Olaf Hartig
+* Reference (see Yutong's transcript entry, below): "[Position Statement: The RDF* and SPARQL* Approach to Annotate Statements in RDF and to Reconcile RDF and Property Graphs](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)" by Olaf Hartig
 
 ### Is “formal reification” a structure that is used frequently, or is reification a case where blank nodes are more often brought into play (e.g. with OWL)? Is one more common (or useful) than the other?
 
@@ -56,20 +56,20 @@ but it’s essentially a way to standardize something that each of the stores do
 
 * David Etlin: Linguists reify events to give semantics of verbs (Slides: ["Terence Parsons (1990):Events in the Semantics of English, A Study in Subatomic Semantics](http://verbs.colorado.edu/~mpalmer/Ling7800/ParsonsMP.pdf)")
 
-* Dean Allemang: I'm sure folks would be interested to see the OMG standard and the blog you mentioned from Bob Duchamp blog: "Reification is irrelevant"
+* Dean Allemang: I'm sure folks would be interested to see the OMG standard and the blog you mentioned from Bob Duchamp blog: "Reification is irrelevant" (See link above under "RDF* and SPARQL*")
 
 ### Concepts mentioned
-- [[FIBO]] ([[Financial Industry Business Ontology]])
+- FIBO (Financial Industry Business Ontology)
 - Financial industry "swap"
-- [[Credit default swap]]
-- [[Interest rate swap]]
-- [[Super-typing]]
-- [[Sub-typing]]
-- [[Modularity]]
-- [[Competency Questions]]
-- [[Bottom-up Modeling]]
-- [[Reification]]
-- [[Distributed Systems]]
+- Credit default swap
+- Interest rate swap
+- Super-typing
+- Sub-typing
+- Modularity
+- Competency Questions
+- Bottom-up Modeling
+- Reification
+- Distributed Systems
 
 ### Books
-* Ontology Engineering (Synthesis Lectures on the Semantic Web: Theory and Technology)
+* Ontology Engineering (Synthesis Lectures on the Semantic Web: Theory and Technology) (See link above under "Zoom chat transcript")
