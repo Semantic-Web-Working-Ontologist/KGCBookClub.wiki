@@ -42,7 +42,7 @@
 * This question wasn't addressed directly, but was touched on above, in the "RDF* and SPARQL*" section.
 ## Meeting Minutes
 
-* Report book errors by creating a new issue on the GitHub site.
+* Report book errors by creating a new issue on the GitHub site, or adding to [this](https://github.com/Semantic-Web-Working-Ontologist/KGCBookClub/issues/38) one.
 
 ## Zoom chat transcript
 
