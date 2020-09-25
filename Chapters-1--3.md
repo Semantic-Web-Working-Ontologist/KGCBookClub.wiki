@@ -44,7 +44,7 @@
 
 * Report book errors by creating a new issue on the GitHub site, or adding to [this](https://github.com/Semantic-Web-Working-Ontologist/KGCBookClub/issues/38) one.
 
-## Zoom chat transcript
+## Zoom chat transcript (pasted as-written but with added hyperlinks where appropriate)
 
 * Jim Hendler: At the risk of promoting a different book, Kendall and McGuinness' _[Ontology Engineering](https://www.amazon.com/Ontology-Engineering-Synthesis-Lectures-Semantic/dp/1681733102)_ is more focused on ontology development per se, but has a lot about developing use cases and competency questions at a level deeper than when Dean and I went into it
 
