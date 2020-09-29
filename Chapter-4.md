@@ -1,4 +1,6 @@
 ## Questions
 
+### Examples of how Linked Data on web pages is used in the wild (beyond SEO)?
+On page 73 you mention converters for extracting linked data from web pages. Are there any examples you could share of this in action (i.e. beyond Google's Rich Results), and what the benefit is for pages that publish, say Schema.org as JSON-LD? (Some motivation for this: how make a case to colleagues and clients that this is something to include in a web project). 
 
 ## Meeting Minutes
