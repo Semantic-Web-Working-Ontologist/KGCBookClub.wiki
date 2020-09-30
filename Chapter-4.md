@@ -11,4 +11,9 @@ For instance, having a model expressed with RDF triples that seat on top of a sy
 
 I am curious to learn more about the history of this "shared" understanding about RDF merging and federation. How that happened - what was the dynamics between different parties in the standardisation process back then.
 
+### converting relational databases to RDF
+
+I would like to learn more about converting relational databases to RDF.
+If time allows, could you elaborate on this topic, the process, the tools used?
+
 ## Meeting Minutes
