@@ -7,4 +7,8 @@ On page 73 you mention converters for extracting linked data from web pages. Are
 
 For instance, having a model expressed with RDF triples that seat on top of a system to federate data that are siloed in various DBs.
 
+### Can you please elaborate on this "Transferring RDF datasets from one store to another" being a "result of ... [an] aggressive standardisation process"
+
+I am curious to learn more about the history of this "shared" understanding about RDF merging and federation. How that happened - what was the dynamics between different parties in the standardisation process back then.
+
 ## Meeting Minutes
