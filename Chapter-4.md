@@ -53,5 +53,13 @@ Here are some focused on UML oriented OWL visualizations:
 * [TopQuadrant](https://www.topquadrant.com/) as one tool
 * [http://www.visualdataweb.de/webvowl/#foaf](http://www.visualdataweb.de/webvowl/#foaf)
 
+### Examples of how Linked Data on web pages is used in the wild (beyond SEO)?
 
+* There is a great example in chapter 10 of the book in which [schema.org](https://schema.org/) is used in a shopping context
+* Amazon Alexa is another great example of an application making use of the Linked data for instance to give the opening hours listed on the webpage of a shop
+* We all know of [The Open Graph protocol](https://ogp.me/) through the Facebook like button.
+  * The "like button" on Facebook (and other sites) uses the Open Graph Protocol which is based on RDFa
+  * If you use an RDFa parser on a page that uses the Open Graph Protocol, you can extract data
+
+All the above (+ SEO) are great examples of why you would include schema.org and other RDF-based information on your website.
  
