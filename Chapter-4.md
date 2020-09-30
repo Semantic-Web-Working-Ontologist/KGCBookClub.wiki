@@ -32,3 +32,26 @@ In the context of data federation in an enterprise environment,
 
 
 ## Meeting Minutes
+
+### Linked Data Jazz
+
+* Yes this app is powered by a triple store
+* Here is a non-exhaustive list of other examples of such app:
+  * [http://www.ontobee.org/](http://www.ontobee.org/)
+  * [https://spec.edmcouncil.org/](https://spec.edmcouncil.org/)
+  * [http://www.visualdataweb.org/relfinder.php](http://www.visualdataweb.org/relfinder.php)
+  * [https://essepuntato.it/lode/](https://essepuntato.it/lode/)
+  * [http://cltl.nl/visualrdf/?url=http://cltl.nl/visualrdf/](http://cltl.nl/visualrdf/?url=http://cltl.nl/visualrdf/)
+
+Some of those are visualization tools. It would be interesting to have people add the one they know so we can have a list of them:
+ 
+*
+*
+
+Here are some focused on UML oriented OWL visualizations:
+
+* [TopQuadrant](https://www.topquadrant.com/) as one tool
+* [http://www.visualdataweb.de/webvowl/#foaf](http://www.visualdataweb.de/webvowl/#foaf)
+
+
+ 
