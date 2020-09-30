@@ -16,4 +16,9 @@ I am curious to learn more about the history of this "shared" understanding abou
 I would like to learn more about converting relational databases to RDF.
 If time allows, could you elaborate on this topic, the process, the tools used?
 
+### Linked Data Jazz
+Is Linked Data Jazz an example of a web service ("single index of information resources") built on top of RDF?
+[https://linkedjazz.org/]
+Would be happy to hear more examples, if anyone has a list or collects :) RDF apps
+
 ## Meeting Minutes
