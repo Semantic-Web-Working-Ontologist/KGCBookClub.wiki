@@ -20,4 +20,15 @@ If time allows, could you elaborate on this topic, the process, the tools used?
 Is Linked Data Jazz an example of a web service ("single index of information resources") built on top of RDF? [https://linkedjazz.org/](https://linkedjazz.org/)
 Would be happy to hear more examples, if anyone has a list or collects :) RDF apps
 
+### Control access 
+
+In the context of data federation in an enterprise environment,
+
+* what are your views on the data access control?
+* and which are the technologies you are aware of that can make the control access transparent?
+
+...for instance when building up an enterprise knowledge graph with instance data. 
+
+
+
 ## Meeting Minutes
