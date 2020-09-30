@@ -85,3 +85,8 @@ Certain large enterprises (especially ones that result from mergers) have innume
 - The standard ensures that any RDF compliant DB (triple store), regardless of the vendor or the way it has been implemented, will always interpret RDF data the same way. And this can be mathematically proven. Therefore RDF data can easily be moved from one RDF triple store to another.
 - The strong mathematical foundation is the reason why the RDF standard is still around and used after all these years. It provides a strong and reliable logic that enables proof.
 - RDFa standard is very modest - does what it sets out to do very well, and doesn't try to do too much (Dean Allemang)
+- The power of the Semantic Web standards is that many interoperable tools & systems may arise naturally
+
+### Control access 
+
+- Security as been dealt with often late on the Web (see the history of HTTP -> HTTPS) and in the Semantic Web it is recognized as a big problem (e.g. [http://wimmics.inria.fr/projects/shi3ld/](http://wimmics.inria.fr/projects/shi3ld/) ) but no standards of W3C address that although the next working groups of W3C may be working on security aspects at W3C such as Canonical RDF etc. (Fabien Gandon)
