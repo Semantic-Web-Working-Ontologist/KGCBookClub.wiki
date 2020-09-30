@@ -78,3 +78,10 @@ Certain large enterprises (especially ones that result from mergers) have innume
   - [ANZO from Cambridge Semantics](https://www.cambridgesemantics.com/product/)
   - [xR2RML](https://github.com/frmichel/morph-xr2rml)
   - [Tarql](http://tarql.github.io/)
+
+### Can you please elaborate on this "Transferring RDF datasets from one store to another" being a "result of ... [an] aggressive standardisation process"
+
+- The key point here having some well-defined standards.
+- The standard ensures that any RDF compliant DB (triple store), regardless of the vendor or the way it has been implemented, will always interpret RDF data the same way. And this can be mathematically proven. Therefore RDF data can easily be moved from one RDF triple store to another.
+- The strong mathematical foundation is the reason why the RDF standard is still around and used after all these years. It provides a strong and reliable logic that enables proof.
+- RDFa standard is very modest - does what it sets out to do very well, and doesn't try to do too much (Dean Allemang)
