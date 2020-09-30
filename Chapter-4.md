@@ -62,4 +62,19 @@ Here are some focused on UML oriented OWL visualizations:
   * If you use an RDFa parser on a page that uses the Open Graph Protocol, you can extract data
 
 All the above (+ SEO) are great examples of why you would include schema.org and other RDF-based information on your website.
- 
+
+### Do you have some example of such applications embedding actual code in the triples?
+
+Certain large enterprises (especially ones that result from mergers) have innumerable relational databases, for which you can create a virtualized graph layer on top. This graph layer can in some cases embed pieces of code (which is actually data) to extract the data from a specific DB.
+
+### converting relational databases to RDF
+
+* Tools for converting relational databases into Graph Database (RDF triple based)
+  - [OpenLink Structured Data Sniffer](https://chrome.google.com/webstore/detail/openlink-structured-data/egdaiaihbdoiibopledjahjaihbmjhdj?hl=en) Chrome Extension
+  - [Data.world](https://data.world/) has a tool called UltraWrap
+  - [Stardog](https://www.stardog.com/) also has one
+  - [SPARQL micro service](https://github.com/frmichel/sparql-micro-service)
+  - [OnTop](https://github.com/ontop/ontop)
+  - [ANZO from Cambridge Semantics](https://www.cambridgesemantics.com/product/)
+  - [xR2RML](https://github.com/frmichel/morph-xr2rml)
+  - [Tarql](http://tarql.github.io/)
