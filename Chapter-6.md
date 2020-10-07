@@ -39,5 +39,8 @@ iii. How is semantic search related to SPARQL? And is is potentially possible to
 
 P.s. (mini rant) I have studied Latin and now I can say that Latin is a breeze :) - Just wanted to share :)]
 
+### Fourth edition suggestion
+
+Perhaps in a subsequent edition you might consider extending the "Data in queries" section (p. 176) to show how a VALUES table (Q 6.66) can be used to simplify a UNION query (Q 6.60).
 
 ## Meeting Minutes
