@@ -44,3 +44,35 @@ P.s. (mini rant) I have studied Latin and now I can say that Latin is a breeze :
 Perhaps in a subsequent edition you might consider extending the "Data in queries" section (p. 176) to show how a VALUES table (Q 6.66) can be used to simplify a UNION query (Q 6.60).
 
 ## Meeting Minutes
+
+### FORMAT LATER ###
+    - #insights
+        - [[Data.World]] allows you to query in either [[SQL]] or [[SPARQL]]
+        - From the query interface in the [[Semantic Web for the Working Ontologist]] website (e.g. http://workingontologist.org/Queries/ch-6-18-20.html), you can click the owl and view the query in [[Data.World]]
+        - Representation in strings can be confusing, due to language differences and other overlaps of data
+            - If you can, represent as a "thing" instead of as a string
+        - Property-paths tend to have a positive impact on query performance
+        - [[Semantic Arts]] has introduced a concept called [[SemOps]], which is the application of [[DevOps]] and [[Continuous Integration]] applied to [[Ontology]] development
+            - #tools
+                - [[Terminus Hub]] by [[TerminusDB]]
+                    - https://terminusdb.com/hub/
+                    - [[Git]] for knowledge graphs
+                - [[RDFUnit]]
+                    - http://aksw.org/Projects/RDFUnit.html
+                    - [[RDF]] unit-testing suite
+    - #comments
+        - Examples done during bookclub sessions will be kept in [[Data.World]] here - [[Dean Allemang]]
+            - https://data.world/swwo/bookclubexamplequeries/workspace
+        - Many people come to learn [[SPARQL]] as their first [[query language]] - [[Dean Allemang]]
+            - Those who have already learned [[SQL]] often find [[SPARQL]] confusing
+        - A string usually refers to a literal. A "thing" can be anything referred to by a URI - [[Matthias Sesboue]]
+        - `string = “datatype property”` and `thing = “object property”` - Andy Fitzgerald
+        - `MINUS` takes a subtractive stance to querying, while `FILTER NOT EXISTS` takes a "do not match" stance - [[Ellie Young]]
+    - #keyq
+        - Could you query the entire [[WWW]]?
+            - #comments
+                - You would need to know something about the data - [[Dean Allemang]]
+                    - #insights
+                        - [[SPARQL]] allows you to query the structure of the data if you don't already know the schema
+    - #books
+        - [[Weaving the Web]] by [[Tim Berners Lee]]
