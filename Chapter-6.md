@@ -12,4 +12,32 @@ Last week I have attended a webinar from the company Semantic Arts in which they
 
 Can you recommend an in-depth treatment of property paths? They look to be very powerful--and to have a (usually) positive impact on query performance--but seem quite under-documented (your and DuCharme's books notwithstanding). [This](https://hal.inria.fr/hal-01930697/document) reference is quite useful, but I'm hoping there are others.
 
+###Learning SPARQL by “speaking” it [A1 level student] 
+
+This thread has 1 prompt for a green-horn exercise (i) and 2 broad questions (ii, iii). [and this is where it stops to be structured :)]
+
+
+i. Can we please write together two queries [I know from experience that this is the best way to learn a language.] 
+So, 1st query (both are taken from TBL’s book Weaving the Web - https://www.w3.org/People/Berners-Lee/Weaving/ p. 179-180)
+
+*[Please excuse my terrible SPARQL! I am learning]*
+
+a. Yellow cars for sale 
+
+SELECT ?q
+WHERE { ?q a: dbo:vehicle 
+                  ?q hasColor: ?color
+FILTER {?color = yellow
+}
+
+b. Did any baseball teams play yesterday in a place where the temperature was 22 C?
+
+[HELP!]
+
+ii. Is it true that the breadth and depth of my understanding of datasets depends on my ability to write SPARQL queries.
+iii. How is semantic search related to SPARQL? And is is potentially possible to build a "converter"/"translator" from natural language to SPARQL? It seems that we are now in the situation where we need to speak the language of the system in order to talk to it.
+
+P.s. (mini rant) I have studied Latin and now I can say that Latin is a breeze :) - Just wanted to share :)]
+
+
 ## Meeting Minutes
