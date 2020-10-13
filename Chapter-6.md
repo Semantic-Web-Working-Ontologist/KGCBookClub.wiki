@@ -50,6 +50,7 @@ Perhaps in a subsequent edition you might consider extending the "Data in querie
 * SPARQL as a first query language is pretty easy to learn.
 * It turns out that it is harder to learn SPARQL coming from another query language experience such as SQL.
 * From the query interface in the [Semantic Web for the Working Ontologist website](http://workingontologist.org/Queries/ch-6-18-20.html), you can click the owl and view the query in Data.World snippet.
+* Examples done during book club sessions will be kept in Data.World [here](https://data.world/swwo/bookclubexamplequeries/workspace)
 
 ### Learning SPARQL by “speaking” it [A1 level student]
 
@@ -58,6 +59,8 @@ Perhaps in a subsequent edition you might consider extending the "Data in querie
 * BE careful to make the difference between a string and a "thing"
   * Representation in strings can be confusing, due to language differences and other overlaps of data
   * If possible, represent as a "thing" instead of as a string
+  * A string usually refers to a literal. A "thing" can be anything referred to by a URI
+  * `string = “datatype property”` and `thing = “object property”`
 
 ### Property paths
 
@@ -72,35 +75,19 @@ Query engine notes:
 ### DevOps concepts applied to RDF
 
 * [Semantic Arts](https://www.semanticarts.com/) has introduced a concept called SemOps, which is the application of [DevOps](https://en.wikipedia.org/wiki/DevOps) and Continuous Integration applied to Ontology development: [see their webinar on youtube](https://www.youtube.com/watch?v=Iu8fcJKVk1c)
+* There also exist some tools:
+  * [Terminus Hub](https://terminusdb.com/hub/) by [TerminusDB](https://terminusdb.com/) is a version control system for KG like Git
+  * [RDFUnit](http://aksw.org/Projects/RDFUnit.html) is an RDF unit-testing suite
+  * Some others are mentioned in the above mentioned Semantic Arts webinar
+* Mr. Allemang is going to submit an abstract on the subject describing the process used and open-sourced by [the EDM Council for FIBO](https://spec.edmcouncil.org/fibo/ontology_tools.html)
+* There exists a standard to describe the data structure which is called [SHACL](https://www.w3.org/TR/shacl/)
+* You can use ASK SPARQL queries to define unit tests for your ontology but it is not the best way to do it since such query only returns True or False. You want to have a description of what failed and why.
 
-### FORMAT LATER ###
-    - #insights
-        - [[Data.World]] allows you to query in either [[SQL]] or [[SPARQL]]
-        - From the query interface in the [[Semantic Web for the Working Ontologist]] website (e.g. http://workingontologist.org/Queries/ch-6-18-20.html), you can click the owl and view the query in [[Data.World]]
-        - Representation in strings can be confusing, due to language differences and other overlaps of data
-            - If you can, represent as a "thing" instead of as a string
-        - Property-paths tend to have a positive impact on query performance
-        - [[Semantic Arts]] has introduced a concept called [[SemOps]], which is the application of [[DevOps]] and [[Continuous Integration]] applied to [[Ontology]] development
-            - #tools
-                - [[Terminus Hub]] by [[TerminusDB]]
-                    - https://terminusdb.com/hub/
-                    - [[Git]] for knowledge graphs
-                - [[RDFUnit]]
-                    - http://aksw.org/Projects/RDFUnit.html
-                    - [[RDF]] unit-testing suite
-    - #comments
-        - Examples done during bookclub sessions will be kept in [[Data.World]] here - [[Dean Allemang]]
-            - https://data.world/swwo/bookclubexamplequeries/workspace
-        - Many people come to learn [[SPARQL]] as their first [[query language]] - [[Dean Allemang]]
-            - Those who have already learned [[SQL]] often find [[SPARQL]] confusing
-        - A string usually refers to a literal. A "thing" can be anything referred to by a URI - [[Matthias Sesboue]]
-        - `string = “datatype property”` and `thing = “object property”` - Andy Fitzgerald
-        - `MINUS` takes a subtractive stance to querying, while `FILTER NOT EXISTS` takes a "do not match" stance - [[Ellie Young]]
-    - #keyq
-        - Could you query the entire [[WWW]]?
-            - #comments
-                - You would need to know something about the data - [[Dean Allemang]]
-                    - #insights
-                        - [[SPARQL]] allows you to query the structure of the data if you don't already know the schema
-    - #books
-        - [[Weaving the Web]] by [[Tim Berners Lee]]
+### MINUS vs FILTER NOT EXISTS?
+
+* `MINUS` takes a subtractive stance to querying, while `FILTER NOT EXISTS` takes a "do not match" stance
+* See the recording of the session of a detailed example.
+
+### Book
+
+* [Weaving the Web](https://www.amazon.fr/Weaving-Web-Original-Ultimate-Destiny/dp/006251587X) by Tim Berners Lee
