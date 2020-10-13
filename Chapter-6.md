@@ -45,6 +45,12 @@ Perhaps in a subsequent edition you might consider extending the "Data in querie
 
 ## Meeting Minutes
 
+### Chapter summary
+
+* SPARQL as a first query language is pretty easy to learn.
+* It turns out that it is harder to learn SPARQL coming from another query language experience such as SQL.
+* From the query interface in the (http://workingontologist.org/Queries/ch-6-18-20.html)[Semantic Web for the Working Ontologist website], you can click the owl and view the query in Data.World snippet.
+
 ### FORMAT LATER ###
     - #insights
         - [[Data.World]] allows you to query in either [[SQL]] or [[SPARQL]]
