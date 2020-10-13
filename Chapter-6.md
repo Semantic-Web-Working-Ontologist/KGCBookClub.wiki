@@ -51,6 +51,27 @@ Perhaps in a subsequent edition you might consider extending the "Data in querie
 * It turns out that it is harder to learn SPARQL coming from another query language experience such as SQL.
 * From the query interface in the [Semantic Web for the Working Ontologist website](http://workingontologist.org/Queries/ch-6-18-20.html), you can click the owl and view the query in Data.World snippet.
 
+### Learning SPARQL by “speaking” it [A1 level student]
+
+* You can use SPARQL to query the structure of data so you can then build your queries
+* You can experiment with the book online examples or with the many freely available datasets
+* BE careful to make the difference between a string and a "thing"
+  * Representation in strings can be confusing, due to language differences and other overlaps of data
+  * If possible, represent as a "thing" instead of as a string
+
+### Property paths
+
+* For details about property paths, look at the specs
+* Property-paths tend to have a positive impact on query performance
+
+Query engine notes:
+
+* The order of triples in a SPARQL query has an impact on the performance
+* Though modern query engines have optimizer (Jena does not)
+
+### DevOps concepts applied to RDF
+
+* [Semantic Arts](https://www.semanticarts.com/) has introduced a concept called SemOps, which is the application of [DevOps](https://en.wikipedia.org/wiki/DevOps) and Continuous Integration applied to Ontology development: [see their webinar on youtube](https://www.youtube.com/watch?v=Iu8fcJKVk1c)
 
 ### FORMAT LATER ###
     - #insights
