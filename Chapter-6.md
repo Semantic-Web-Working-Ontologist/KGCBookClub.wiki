@@ -51,6 +51,7 @@ Perhaps in a subsequent edition you might consider extending the "Data in querie
 * It turns out that it is harder to learn SPARQL coming from another query language experience such as SQL.
 * From the query interface in the (Semantic Web for the Working Ontologist website)[http://workingontologist.org/Queries/ch-6-18-20.html], you can click the owl and view the query in Data.World snippet.
 
+
 ### FORMAT LATER ###
     - #insights
         - [[Data.World]] allows you to query in either [[SQL]] or [[SPARQL]]
