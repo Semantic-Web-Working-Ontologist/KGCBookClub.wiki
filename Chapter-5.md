@@ -16,7 +16,7 @@ And now my questions:
 
 1. Can you write your way towards the Giant Global Graph? [Or: Writing about the http://cat]
 
-Context: I know this might sound radical at first, yet it is about a way of writing on the Web that if applied would mean texts as graphs from the very conception and texts with Wikidata boxes, without the need to semantically annotate them, but rather from the very beginning write them with the proper naming in mind. 
+I know this might sound radical at first, yet it is about a way of writing on the Web that if applied would mean texts as graphs from the very conception and texts with Wikidata boxes, without the need to semantically annotate them, but rather from the very beginning write them with the proper naming in mind. 
 
 That is if I create content (excuse me for this word :)) about Mytsie, my first thing is not content strategy, nor SEO, neither it is what domain name to choose. It is rather to think about how to create stable URIs and second to understand how Mytsie relates to the other world (that is the world of other URIs, preferably in the Linked data spirit of reusing other data) 
 
@@ -26,7 +26,7 @@ That is if I create content (excuse me for this word :)) about Mytsie, my first 
 
 - my first guess is naming
 
-Context: I have been thinking through data and text for a long time. And now I realized this is not about data first, data-driven etc. It is about naming! The communicative aspect of pointing (not with finger) but using a URI, making sure both a human and a machine sees what you are talking about. 
+I have been thinking through data and text for a long time. And now I realized this is not about data first, data-driven etc. It is about naming! The communicative aspect of pointing (not with finger) but using a URI, making sure both a human and a machine sees what you are talking about. 
 
 - other ideas:
 
