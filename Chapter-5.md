@@ -38,7 +38,6 @@ I have been thinking through data and text for a long time. And now I realized t
 
 ## Meeting Minutes
 
-- [[KGC Bookclub]] - `Session 05`with [[Fabien Gandon]] on [[SWWO: CH 05]], [[Linked Data]]
     - #insights
         - Linked data allows us to navigate the web without ever clicking a hyperlink
             - Additionally allows outside services to engage with the data on the page, since it is machine readable (in, say, [[RDFa]] or [[JSON-LD]] format), without the services ever being specified by the data creator
