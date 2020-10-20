@@ -44,7 +44,7 @@ I have been thinking through data and text for a long time. And now I realized t
   * Linked data allows us to navigate the web without ever clicking a hyperlink
   * Additionally allows outside services to engage with the data on the page, since it is machine-readable (in, say, RDFa or JSON-LD format), without the services ever being specified by the data creator
 * You can also extract data from some JSON API that does not provide any JSON-LD data, such as the LinkedIn one for instance, and create a mapping to build JSON-LD data so you now have a JSON-LD API.
-* There are a lot of tools tools translate between the various RDF formats that you can then use to get the format you like.
+* There are a lot of tools translate between the various RDF formats that you can then use to get the format you like.
 
 * Content Negotiation determines what type of content format should be served, depending on who is making the request (i.e. machine or human)
   * For example, a human would need HTML as opposed to RDFa or JSON-LD or Turtle format (which a machine/server would more likely need)
@@ -64,7 +64,20 @@ From Fabien Gandon:
   * `curl -o ouput-file.txt -L -H "Accept: application/rdf+xml" http://dbpedia.org/resource/Paris`
   * `curl -o ouput-file.txt -L -H "Accept: application/json" http://dbpedia.org/resource/Paris`
   * `curl -o ouput-file.txt -L -H "Accept: application/ld+json" http://dbpedia.org/resource/Paris`
+* Witness the content negociation and redirection in action:
+  * `curl -o ouput-file.txt -v http://dbpedia.org/data/Paris`
 
+### How do we choose which URIs to include in our dataset [i.e. there are several URIs for one and the same thing, on what factors do we decide which one to include in our dataset]?
+
+* URI is the cornerstone of the web architecture
+* You don't necessarily have to choose between different URIs for the same resource. You can use the `owl:sameAs` predicate for instance to specify multiple URIs are referring to the same resource.
+* If you want to choose between multiple URIs for the same resource, choose the one for which the dereferencing process works
+
+### Is there an analog in the physical world, that is the not so abstracted world vs. cyberspace, where we have I. a name for the thing and II. a name for the description of the thing. Is it like I. The bag of chips and its contents (words) and II. the chips inside or is it like I. the cake II. a label with ingredients next to it. [ref. p. 102]
+
+* Fabien Gandon has a great chocolate analogy to understand RDF. "If you understand chocolate, you understand RDF"
+
+### Extract links and resources from Fabien Gandon
 
 
 
