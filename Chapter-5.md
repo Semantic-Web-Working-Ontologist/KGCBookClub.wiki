@@ -79,28 +79,14 @@ From Fabien Gandon:
 
 ### Extract links and resources from Fabien Gandon
 
+The pointers of today:
 
-
-            - #tosearch
-                - [[Content Negotiation]]
-        - [[OWL]] has a predicate called [[Linkset]] that allows you to assert that two [[URI]]s are talking about the same resource, even if they're not pointing to the same resource
-            - This allows other people or machines to later annotate your dataset for completion
-                - There is even an entire domain within the [[Semantic Web]] that focuses on this
-            - Allows people to better utilize [[Follow Your Nose]]
-        - [[Linked Open Data Cloud]] is only a very small subset of all the [[Linked Open Dataset]]s
-            - Specifically, only the ones that have published with 5-star ratings
-            - #tools
-                - [[Linked Open Data Cloud]]
-                    - https://lod-cloud.net/
-    - #keyq
-        - What role could the  [[SOLID Protocol]] and [[Solid Ecosystem]] play in the ecosystem of [[Linked Data]]?
-    - #tools
-        - [[Google Knowledge Graph]] Search API
-            - https://developers.google.com/knowledge-graph
-        - [[DBPedia Spotlight]]
-            - Uses [[Natural Language Processsing]] (specifically [[Named-Entity Recognition]]) to extract [[Linked Data]], linked to [[DBPedia]] itself, from any text
-            - https://www.dbpedia-spotlight.org/
-    - #tosearch
-        - Web Futures Manifesto by [[Web Science Trust]]
-        - [[Yandex]]
-        - [[COOL URI]]
+* DBpedia Spotlight https://www.dbpedia-spotlight.org/demo/
+* LOD Live on Paris http://en.lodlive.it/?http://fr.dbpedia.org/resource/Paris
+* Cool URIs https://www.w3.org/TR/cooluris/#cooluris
+* The owl:sameAs relation to declaring that two URIs identify the same resource https://www.w3.org/TR/2012/REC-owl2-syntax-20121211/#Individual_Equality
+* A diagram fo the LOD Cloud http://lod-cloud.net/
+* The RDF Translator: http://rdf-translator.appspot.com/
+* RDF descriptions of... RDF sources using VoID ontology and available at a SPARQL endpoint http://void.rkbexplorer.com/sparql/
+* Web Futures: Inclusive, Intelligent, Sustainable. The 2020 Manifesto for Web Science https://www.webscience.org/2020/07/09/the-2020-manifesto-for-web-science/
+* After today's session, if you haven't watched them before, you may want to watch the TED talks of Sir Tim (especially the 2009 and 2010 ones): https://www.ted.com/speakers/tim_berners_lee?language=en
