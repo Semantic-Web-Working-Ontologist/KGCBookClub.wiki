@@ -38,13 +38,20 @@ I have been thinking through data and text for a long time. And now I realized t
 
 ## Meeting Minutes
 
-- Matei's notes
-    - #insights
-        - Linked data allows us to navigate the web without ever clicking a hyperlink
-            - Additionally allows outside services to engage with the data on the page, since it is machine readable (in, say, [[RDFa]] or [[JSON-LD]] format), without the services ever being specified by the data creator
-        - [[JSON]] data from any API (which produces predictable data formats, like [[LinkedIn]] API, for example) can be transformed into linked data ([[JSON-LD]]) using fixed context
-        - [[Content Negotiation]] determines what type of content format should be served, depending on who is making the request (i.e. machine or human)
-            - For example, a human would need [[HTML]] as opposed to [[RDFa]] or [[JSON-LD]] or [[Turtle]] format (which a machine/server would more likely need)
+### Can you give us some examples of how content negotiation might be used alongside publishing linked data in an HTML document (as JSON-LD in a document `head` or RDFa)?
+
+* The plugin Xoperator (I am not sure of the name) enhances the user experience, interpreting the web page as a data source alongside the human-readable page. It extracts RDFa pieces of information and makes it available to the human.
+  * Linked data allows us to navigate the web without ever clicking a hyperlink
+  * Additionally allows outside services to engage with the data on the page, since it is machine-readable (in, say, RDFa or JSON-LD format), without the services ever being specified by the data creator
+* You can also extract data from some JSON API that does not provide any JSON-LD data, such as the LinkedIn one for instance, and create a mapping to build JSON-LD data so you now have a JSON-LD API.
+* There are a lot of tools tools translate between the various RDF formats that you can then use to get the format you like.
+
+* Content Negotiation determines what type of content format should be served, depending on who is making the request (i.e. machine or human)
+  * For example, a human would need HTML as opposed to RDFa or JSON-LD or Turtle format (which a machine/server would more likely need)
+* Use [`curl` tool](https://fr.wikipedia.org/wiki/CURL) to control the content negotiation yourself (since the browser does not let you chose usually)
+
+
+
             - #tosearch
                 - [[Content Negotiation]]
         - [[OWL]] has a predicate called [[Linkset]] that allows you to assert that two [[URI]]s are talking about the same resource, even if they're not pointing to the same resource
