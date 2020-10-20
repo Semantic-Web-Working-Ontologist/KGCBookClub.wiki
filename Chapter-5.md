@@ -50,6 +50,22 @@ I have been thinking through data and text for a long time. And now I realized t
   * For example, a human would need HTML as opposed to RDFa or JSON-LD or Turtle format (which a machine/server would more likely need)
 * Use [`curl` tool](https://fr.wikipedia.org/wiki/CURL) to control the content negotiation yourself (since the browser does not let you chose usually)
 
+From Fabien Gandon:
+
+* an example of the same piece of information in different formats:
+  * http://www.wikidata.org/entity/Q23014205
+  * http://www.wikidata.org/entity/Q23014205.json
+  * http://www.wikidata.org/entity/Q23014205.rdf
+  * http://www.wikidata.org/entity/Q23014205.ttl
+  * http://www.wikidata.org/entity/Q23014205.nt
+* Play with CURL on your machine and check the content of the output-file.txt at every step:
+  * `curl -o ouput-file.txt -L -H "Accept: text/html" http://dbpedia.org/resource/Paris`
+  * `curl -o ouput-file.txt -L -H "Accept: text/turtle" http://dbpedia.org/resource/Paris`
+  * `curl -o ouput-file.txt -L -H "Accept: application/rdf+xml" http://dbpedia.org/resource/Paris`
+  * `curl -o ouput-file.txt -L -H "Accept: application/json" http://dbpedia.org/resource/Paris`
+  * `curl -o ouput-file.txt -L -H "Accept: application/ld+json" http://dbpedia.org/resource/Paris`
+
+
 
 
             - #tosearch
