@@ -10,4 +10,6 @@ I had trouble finding normative information about the OMG CVL (Commonality Varia
 
 [Commonality Variability standard](http://vamos2013.isti.cnr.it/downloads/Haugen-ChaosVanityLimitations.pdf)
 
+[Unreasonable effectiveness of Data](https://static.googleusercontent.com/media/research.google.com/fr//pubs/archive/35179.pdf)
+
 
