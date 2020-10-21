@@ -116,3 +116,31 @@ Running, for example, [Extruct](https://github.com/scrapinghub/extruct)"https://
   * When I managed a public research office, people would call in and say things like, “I was watching Channel 48 maybe five years ago, and there was this program on knitting with a woman wearing a red shirt. Oh, and it was snowing outside. Can you find it for me?” I realized early on that the structure of traditional databases didn’t match the way people’s memories worked, which was closer to what KG defines as nodes and edges. One potential value for content producers is the ability to interrelate their data with a broad federated network of what may seem like peripheral information but may be exactly what the users need.
 * _Andy Fitzgerald_:
   * @François Re: the /# URLs … that seems to be the Yoast preference, though I agree, it feels awkward. We didn’t get into slash vs. hash with our chapter this week, but I’d love to hear more about folks’ feelings on how better to do that.
+
+### @Matei asked a very interesting question, and it would be wonderful if you can say a word or two, @Fabien Gandon, about how you see Solid in the world of Linked Data. Thanks. _Teodora Petkova_
+
+* _Fabien Gandon_:
+  * I didn't see the question of @Matei but to start answering SOLID is entirely built on top of linked data principles, in fact, it leverages these principles to propose an alternative to data silos of the GAFAM by (re)distributing the data of the users as linked data and supporting decentralized social applications where the users remain the owners of their data and retain full control over them. You can check the list of the Web standards used in this platform to see how central linked data and semantic Web are: https://github.com/solid/solid#standards-used
+* _Teodora Petkova_:
+  * Thanks, @Fabien Gandon - I have been following Solid for some time now. I think same for @Matei. And when you showed this tool - where you can look up your URI - I entered my Solid WebID :visage_légèrement_souriant: My point is - I know Solid is cool and something that I am working to tell everyone around me about, but what I don't know are ways of presenting its power to people. Something like the Demo you made yesterday. If you have played around with it, I will be curious to learn more. Thanks again! Sending you something: :chocolat_plaquette: in exchange :D
+* _Fabien Gandon_:
+  * Hi, LOD Live seems to require a SPARQL endpoint indeed (have to check) but using the little visualization tool (Visual RDF) we saw three weeks ago I can see my solid card: http://cltl.nl/visualrdf/?url=https://fabiengandon.solidcommunity.net/profile/card#me
+* _Matei Canavra_:
+  * Thanks for bringing this back @Teodora Petkova! And thank you for the links and great detail @Fabien Gandon
+Indeed I was most curious how SOLID could enable users to fluidly interact with Linked Open Data, or if that's even part of the idea behind the project. I would imagine so since it's built on linked data principles (as you mentioned). But I haven't seen much on the interaction from a user's perspective
+For example, I would love an easy way to work with linked open data, directly from my SOLID pod, such that I'm basically an extension of the LOD cloud (with all the permissions, of course)
+  * Perhaps that interaction is meant to fall on the hands of the applications
+* _Andy Fitzgerald_:
+  * Thanks for the note on LOD-Live, @Fabien Gandon. That was the impression I had gotten as well (that in needed a SPARQL endpoint to work). That was what prompted the question of whether endpoints were required/expected … and it sounds like from the other examples we’ve seen that “expected” is maybe not a word we’ll use a lot when exploring data (outside of it being in RDF, of course).
+  * For anyone else interested in the different ways data is represented in DBpedia, I plugged some examples of the different ways data is represented into VisualRDF: 
+    * [Saint-Malo — Page](http://cltl.nl/visualrdf/?url=http%3A%2F%2Fdbpedia.org%2Fpage%2FSait-Malo)
+    * [Saint-Malo — Data](http://cltl.nl/visualrdf/?url=http%3A%2F%2Fdbpedia.org%2Fdata%2FSaint-Malo)
+    * [Saint-Malo — Resource](http://cltl.nl/visualrdf/?url=http%3A%2F%2Fdbpedia.org%2Fresource%2FSaint-Malo)
+  * (“Paris” was a bit much for the tool, so I went a bit further north)
+The “Data” and “Page” views were just what I would have expected (daringly), but the Resource view is a bit of a puzzle. Only births and deaths … and only some of them.
+* _Teodora Petkova_:
+  * @Andy Fitzgerald thanks for the link to your article! I have read it last year and didn't know that was you :visage_légèrement_souriant: Cool! Here's something I wrote with Wordlift re: robots and text. But it is more of a conceptual thing. https://wordlift.io/blog/en/crafting-texts-age-fragmented-reader-experience/  Your examples are great - the three comparisons in the Visual RDF tool. That's surely another "benefit" to show to people re: content.
+* _Andy Fitzgerald_:
+  * Thanks for sharing, @Teodora Petkova! That’s a thought-provoking piece. I liked the cross of the Saarinen-esq “Always design a thing by considering it in its next larger context” with the fundamentally communal nature of narrative. That idea that a literary corpus doesn’t exist in a set of texts, but rather in a shared experience is, I suspect, a big part of what makes what we’ve been studying not just a technical exercise, but a cultural one, too (or maybe first — power to the humanities scholars!).
+* _Teodora Petkova_:
+  * @Andy Fitzgerald sorry for the lag! Can I please steal the "communal nature of narrative" for my thesis :D And you won my heart with the power to humanities. :) Yes, exactly. The reason I want to learn RDFese :) is because I want to be able to understand this language and be able to see what translates, what doesn't, who can speak that language, why, in what environment, how that affects our joint :) semiotic efforts towards a larger understanding of the world and the semiosphere we all inhabit - and all this alien and crazy stuff. :) Thanks for the ping and for reading and looking forward to talk more with you :)
