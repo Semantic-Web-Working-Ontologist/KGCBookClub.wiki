@@ -10,4 +10,11 @@ As chapter 8 appears to (we've not yet read it) introduce RDFS in earnest, was t
 
 Are there other plusses and minuses in addition to these? Is a hybrid approach possible and, if so, what might it look like?
 
+
+### Meaning of Meaning
+
+Could you please expand on how "a modeling construct's meaning is given by the pattern of inferences that can be drawn from it" (pg. 199)?
+
+This feels like an important statement, but I'm having a tough time wrapping my head around the implications. Is there a more tangible example available?
+
 ## Meeting Minutes
