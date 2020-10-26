@@ -29,10 +29,20 @@ This feels like an important statement, but I'm having a tough time wrapping my 
 - About the different levels/fragments/profiles of logic one can use in choosing the right expressivity-complexity balance, in addition to the many possibilities of capturing the semantics you want to apply (RDFS, OWL, SKOS, N3 rules, SPARQL/SPIN rules, RIF SWRL, SKOS, etc.) we can also mention that the SPARQL language you saw in chapter 6 has [a service description mechanism](https://www.w3.org/TR/sparql11-service-description/#sd-defaultEntailmentRegime) to list the features of an endpoint including the entailment profile (i.e. the inferences it performs) on the data it serves [4]
 - On Hybrid SW & ML approaches there are already so many ways of coupling the two worlds: (ML->SW) for predicting missing links, learning ontologies, extracting RDF from raw data, …  (SW->ML) representing and augmenting knowledge graphs before learning, selecting training sets according to semantic features, generating potential explanation for predictions, …  (SW<->ML) coupling reasoning and learning over the same dataset to improve its quality, … One funny(*) example I came across recently: [representing neural networks in RDF](https://arxiv.org/pdf/1907.11569.pdf) [5] to make them [FAIR](https://www.nature.com/articles/sdata201618) [6]
 
-(*) I realize I may be the only one to find this funny.
-[1] ready for a rabbit hole? Here is one… the notion of Ontological Commitment https://en.wikipedia.org/wiki/Ontological_commitment
-[2] https://www.w3.org/2009/08/skos-reference/skos.html#broader
-[3] http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=4F5BA54F7963189352E90CB3E46D392C?doi=10.1.1.183.220&rep=rep1&type=pdf
-[4] https://www.w3.org/TR/sparql11-service-description/#sd-defaultEntailmentRegime  
-[5] https://arxiv.org/pdf/1907.11569.pdf
-[6] https://www.nature.com/articles/sdata201618
+- (*) I realize I may be the only one to find this funny.
+- [1] ready for a rabbit hole? Here is one… the notion of Ontological Commitment https://en.wikipedia.org/wiki/Ontological_commitment
+- [2] https://www.w3.org/2009/08/skos-reference/skos.html#broader
+- [3] http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=4F5BA54F7963189352E90CB3E46D392C?doi=10.1.1.183.220&rep=rep1&type=pdf
+- [4] https://www.w3.org/TR/sparql11-service-description/#sd-defaultEntailmentRegime  
+- [5] https://arxiv.org/pdf/1907.11569.pdf
+- [6] https://www.nature.com/articles/sdata201618
+
+### Remarks from Jereme Mongeon
+
+- Regarding the practicalities of ontological commitment, I’m reminded of Martin Hepp’s paper [Possible Ontologies](http://www.heppnetz.de/files/IEEE-IC-PossibleOntologies-published.pdf)
+- He’s less concerned here with (e.g.) Quinean debates about what we should accept in principle as admissable to ontological discussion, and more about what entities and relations we’re pragmatically willing to accept within our models.
+- Also, fun Wikipedia fact for people sitting in the “AND” part of the Venn Diagram of “Like Philosophical Rabbit Holes” and “Like American Rock Music”:
+  - W.V.O. Quine is the uncle of guitarist Robert Quine, who played with Lou Reed, Matthew Sweet, Marianne Faithfull, and a lot more. And he’s a semi-distant cousin of Dan Auerbach of the Black Keys.
+- In practice, useful ontologies must be small enough to have reasonable familiarization and commitment costs and big enough to provide substantial added value for using them.
+- _Fabien Gandon_: 
+  - absolutely: one design principle in ontology engineering is the "principle of minimal ontological commitment" which reminds me of my young years J https://tel.archives-ouvertes.fr/tel-00378201/document
