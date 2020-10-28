@@ -22,7 +22,7 @@ hasCommander in the real Navy would have a range of several ranks. The use of th
 
 There was a request to assign a homework around modeling a scientific theory.   Let's give this a try. 
 
-Here is a pretty concise description of the Scientific Method, including Facts, Hypotheses and Theories. It doesn't mention Experiments and barely mentions Observations, but it's a start. 
+Here is a pretty concise description of the Scientific Method, including Facts, Hypotheses and Theories. It doesn't mention Experiments and barely mentions Observations, but it's a start. https://www.livescience.com/21491-what-is-a-scientific-theory-definition-of-theory.html
 
 As you read this, you'll see bits of many of the things we talked about; temporality and change (in the way they describe it here, a "theory starts out as a hypothesis".  How do we model that?), examples vs classes (Newton's theory of Gravity and Darwin's theory of Evolution vs. the general notion (i.e., Class) of Theory).    We can have the exercise in various levels of detail, starting from the most superficial:
 
