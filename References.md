@@ -1,6 +1,6 @@
 At various points in the meeting, we make references to other resources.  This is a place to keep them:
 
-[Reification is a red herring](http://www.bobdc.com/blog/reification-is-a-red-herring/)
+[Reification is a red herring](http://www.bobdc.com/blog/reification-is-a-red-herring/)  Blog entry by Bob DuCharme about Reification in RDF and Property Graphs.  There's a lot to say on this topic, and Bob really sets the stage well for the further discussions.
 
 [RDF* and SPARQL*](https://blog.liu.se/olafhartig/2019/01/10/position-statement-rdf-star-and-sparql-star/)
 
