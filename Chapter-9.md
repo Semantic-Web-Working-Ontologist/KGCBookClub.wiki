@@ -2,3 +2,43 @@
 
 
 ## Meeting Minutes
+- #comments
+    - [[Dean Allemang]]
+        - The power of standards comes into play when you want to use various technologies to work with the same models (interoperability!)
+            - E.g. [[Teodora Petkova]] used [[Protege]] while [[Dean Allemang]] uses [[TopBraid Composer]]
+                - #tools
+                    - [[Protege]]
+                        - https://protege.stanford.edu/
+                    - [[TopBraid Composer]]
+                        - https://www.topquadrant.com/products/topbraid-composer/
+        - Suggested to comment and define your model as much as possible
+        - [[Carl Sagan]] describes a fact as something that is observable, while a theory provides the explanation for what is observed
+        - The power of a [[Semantic Model]]
+        - [[PoolParty]] has a very specific solution to the problem of running [[Machine Learning]] over a [[Semantic Model]]
+        - We need a dataset for [[Ontologies]]
+            - [[Dean Allemang]] proposed a name for this, called Ozone (O3), but it's a protected project
+            - [[EDM Council]] is also working on something like this
+        - We need to be more proactive about asking questions ahead of the [[KGC Bookclub]] sessions
+- #questions
+    - [[Teodora Petkova]]
+        - When beginning to model, do you start with the tiny details or the big picture?
+            - #comments
+                - [[Dean Allemang]]
+                    - Rather look at different models that describe the phenomenon you're interested in and find commonality + mediate variability between them as you build your own model
+                    - In practice, you generally have to work both top-down (using other models) and bottom-up from real-world 
+                    - #tools
+                        - [[PoolParty Semantic Suite]]
+        - How, in general, do we search for ontologies and different parts of them?
+            - [[Nick Houlahan]]
+                - #sources
+                    - [[Linked Open Vocabularies]]
+                        - https://lov.linkeddata.es/dataset/lov/vocabs
+            - [[Glen Clatworthy]]
+                - #sources
+                    - [[Dublin Core]]
+- #tosearch
+    - [[California Consumer Privacy Act (CCPA)]]
+    - [[EDM Council]]
+    - [[Ontology Engineering]] course [[Rensselaer Polytechnic Institute]] in Fall 18
+- #books
+    - [[Ontology Engineering (Synthesis Lectures on the Semantic Web: Theory and Technology)]] 
