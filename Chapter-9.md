@@ -57,4 +57,4 @@ How, in general, do we search for ontologies and different parts of them? (Nick 
 - There's a link to request more info; that's where you'll figure out how to view the outputs of the meetings, and find out how to participate in the sessions https://edmcouncil.org/page/CDMC
 
 ### books
-    - [Ontology Engineering (Synthesis Lectures on the Semantic Web: Theory and Technology) 
+    - Ontology Engineering (Synthesis Lectures on the Semantic Web: Theory and Technology) 
