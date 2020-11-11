@@ -11,6 +11,11 @@ On the other hand, there is `schema:domainIncludes` and `schema:rangeIncludes`, 
 
 What about the case where there is a **fixed and finite set of classes** to which the subject/object must belong to at least one, but not necessarily all? Is this better handled by SHACL, since the problem being solved in this scenario (ensuring a subject/object class is among a given list of classes) is primarily a matter of RDF validation rather than RDF inference?
 
+I am having a problem understanding how use of RDFS Range defers from schema: rangeIncludes. I am guessing that use of rdfs:range works across multiple ontology domains where schema:rangeIcludes works within a single ontology domain.
+
+Second unrelated question: We have discussed using Construct to build triples through inference which facilitates identifying relationships that have not been stated explicitly. How do someone then extract the related data they are looking?
+
+Does someone run a Select query at the end of the Construct statement. I think my question has to do with data persistence and my relational db experience and inexperience with semantic data capability.
 
 #### Linkrot?
 What happened to https://www.data.gov/semantic/? At least there are RDF datasets available (https://catalog.data.gov/dataset?res_format=RDF), but would be great to be able to access a SPARQL endpoint... (Side note: is this why the datasets at https://logd.tw.rpi.edu/ are returning Bad Request errors?) 
