@@ -7,4 +7,6 @@
 
 * How is `is in mapping relation with `different from `is in semantic relation with`? Why did we need both and couldn't do with just one?
 
+* SKOS Integrity: `if two concepts are related, one cannot have the other as a broader term`, in general this explanation makes sense. My question here is, say we mention that cars and automobiles are related concept, but automobiles is also a broader concept than cars. For sure we could say that cars are subclassOf automobiles, but it dosent stop us from saying that they are both related concepts as someone could refer cars as automobile also. SO why this rule, how this helps and when should this be violated? Also, could you please provide as example of where this rule could provide an interesting outcome?
+
 ## Meeting Minutes
