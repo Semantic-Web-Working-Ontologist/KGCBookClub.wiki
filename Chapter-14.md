@@ -11,7 +11,8 @@ Does imports just allow one to run inferences, or something more?
 – If you import SKOS, the tool will add the extra classes — and you get those inferences when you run it. 
 – You get a lot more properties as well (e.g. with SKOS).
 – On the other hand, if you import FOAF, then you get a lot. (It's a bit of a kitchen sink — whereas SKOS is tight and well curated). 
-– 
+– TB Composer — had a limited import; though this is potentially difficult from in inferencing POV.
+– Dean: likes to put imports in wherever he's using something. Both for inference, and for the management of **namespaces**
 
 
 ## Meeting Minutes
