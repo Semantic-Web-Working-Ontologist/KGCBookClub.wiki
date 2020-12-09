@@ -14,6 +14,7 @@ Does imports just allow one to run inferences, or something more?
 *  TB Composer -- had a limited import; though this is potentially difficult from in inferencing POV.
 *  Dean: likes to put imports in wherever he's using something. Both for inference, and for the management of **namespaces**
 *  If you don't need the inferences, you don't _need_ to use existing namespaces, but it can be useful to reuse annotation properties (and, in e.g. TB Composer, you can use the autocomplete)
+*  Re: reliability: if your import is mission critical, you may want to download & cache, instead of importing. 
 
 
 ## Meeting Minutes
